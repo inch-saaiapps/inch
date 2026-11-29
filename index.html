@@ -4,6 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Inch — One step is enough</title>
+  <meta name="description" content="A calm student planner that turns overwhelming assignments into one small, doable step—with AI guidance, voice capture, ambient focus, and calendar sync." />
+  <meta property="og:title" content="Inch — One step is enough" />
+  <meta property="og:description" content="Stop staring at overdue lists. Inch breaks work into calm, logical steps and guides you through them." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#FAF8F3" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%2315130F'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23D4B475' font-family='Georgia, serif'>i.</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -111,16 +117,11 @@
     button { cursor: pointer; border: none; background: none; transition: transform 0.28s var(--spring), background 0.28s var(--spring), color 0.28s var(--spring), opacity 0.28s var(--spring), box-shadow 0.28s var(--spring), border-color 0.28s var(--spring); }
     button:active { transform: scale(0.96); }
 
-    /* ---------- LAUNCH WEBSITE ---------- */
     #landingView { position: relative; z-index: 2; }
-    .site-nav-wrap {
-      position: sticky; top: 0; z-index: 30;
-      background: var(--bg-glass); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
-      border-bottom: 1px solid var(--border);
-    }
+    .site-nav-wrap { position: sticky; top: 0; z-index: 30; background: var(--bg-glass); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid var(--border); }
     .site-nav { max-width: 1080px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
     .site-links { display: flex; align-items: center; gap: 24px; }
-    .site-links a { font-size: 13.5px; font-weight: 500; color: var(--ink-secondary); text-decoration: none; transition: color 0.2s; }
+    .site-links a { font-size: 13.5px; font-weight: 500; color: var(--ink-secondary); text-decoration: none; }
     .site-links a:hover { color: var(--ink); }
 
     .site-hero { max-width: 840px; margin: 64px auto 88px; padding: 0 24px; text-align: center; }
@@ -160,10 +161,8 @@
     .faq-q { font-size: 15px; font-weight: 500; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
     .faq-a { font-size: 13.5px; color: var(--ink-secondary); margin-top: 10px; display: none; line-height: 1.6; }
     .faq-item.open .faq-a { display: block; }
-
     .site-footer { border-top: 1px solid var(--border); padding: 36px 24px; max-width: 1040px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; font-size: 12.5px; color: var(--ink-muted); }
 
-    /* ---------- APP SHELL ---------- */
     .app-shell { position: relative; z-index: 2; max-width: 960px; margin: 0 auto; padding: 22px 22px 124px; display: none; }
     .topbar { display: flex; align-items: center; justify-content: space-between; padding: 6px 0 30px; gap: 12px; flex-wrap: wrap; }
     .brand { display: flex; align-items: baseline; gap: 11px; }
@@ -231,7 +230,6 @@
     .today-footer { margin-top: 28px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
     .drowning-trigger { padding: 11px 20px; border-radius: 999px; background: var(--bg-elevated); border: 1px solid var(--border-strong); font-size: 13px; font-weight: 500; color: var(--ink-secondary); }
 
-    /* INBOX & LAYOUTS */
     .inbox-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; position: relative; }
     .search-pill { display: flex; align-items: center; gap: 8px; height: 34px; padding: 0 12px; border-radius: 999px; background: var(--bg-elevated); border: 1px solid var(--border); min-width: 200px; flex: 1; max-width: 300px; }
     .search-pill input { border: none; outline: none; background: transparent; font-size: 12.5px; width: 100%; }
@@ -270,7 +268,6 @@
     .task-table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
     .task-table th, .task-table td { padding: 12px 14px; border-bottom: 1px solid var(--border); }
 
-    /* Timeline, Dump, Matrix, Week, Forms, Progress */
     .timeline-card { padding: 20px; }
     .timeline-scroll { position: relative; height: 500px; overflow-y: auto; border-top: 1px solid var(--border); margin-top: 14px; }
     .timeline-hours { position: relative; height: 960px; }
@@ -403,7 +400,6 @@
       </div>
     </section>
 
-    <!-- WHY INCH -->
     <section id="why" class="site-section">
       <div class="section-head"><h2 class="section-h2">Why normal planners fail when you’re stressed.</h2><p class="hero-sub">When everything feels urgent, a giant to-do list creates paralysis—not progress.</p></div>
       <div class="compare-grid">
@@ -428,7 +424,6 @@
       </div>
     </section>
 
-    <!-- HOW IT WORKS -->
     <section id="how" class="site-section">
       <div class="section-head"><h2 class="section-h2">How to use Inch in 30 seconds.</h2><p class="hero-sub">From brain dump to calm execution.</p></div>
       <div class="steps-3">
@@ -438,7 +433,6 @@
       </div>
     </section>
 
-    <!-- FEATURES -->
     <section id="features" class="site-section">
       <div class="section-head"><h2 class="section-h2">Everything you need, nothing loud.</h2></div>
       <div class="bento-grid">
@@ -449,7 +443,6 @@
       </div>
     </section>
 
-    <!-- PRICING -->
     <section id="pricing" class="site-section">
       <div class="section-head">
         <h2 class="section-h2">Simple, honest pricing.</h2>
@@ -463,7 +456,6 @@
       </div>
     </section>
 
-    <!-- FAQ -->
     <section id="faq" class="site-section">
       <div class="section-head"><h2 class="section-h2">Frequently asked.</h2></div>
       <div class="faq-list">
@@ -490,7 +482,6 @@
       </div>
     </header>
 
-    <!-- 1. TODAY -->
     <section id="view-today" class="view active">
       <div class="view-head stagger" style="--i:0;">
         <div><h1 class="hero-prompt">What’s the smallest thing you can do right now?</h1><p class="hero-sub">Sorted by urgency &amp; exact due time.</p></div>
@@ -511,7 +502,6 @@
       </div>
     </section>
 
-    <!-- 2. CAPTURE -->
     <section id="view-capture" class="view">
       <div class="view-head stagger" style="--i:0;">
         <div><h1 class="hero-prompt">Inbox &amp; capture.</h1><p class="hero-sub">Supports exact times like <span class="kbd">due in 5 mins</span> or <span class="kbd">at 9pm</span>.</p></div>
@@ -555,7 +545,6 @@
       <div id="captureListArea"></div>
     </section>
 
-    <!-- 3. SCHEDULE -->
     <section id="view-schedule" class="view">
       <div class="view-head stagger" style="--i:0;">
         <div><h1 class="hero-prompt">Your week, paced calmly.</h1><p class="hero-sub">Scheduled in your local timezone around clubs &amp; Google Calendar.</p></div>
@@ -575,17 +564,15 @@
       </div>
     </section>
 
-    <!-- 4. REFLECT -->
     <section id="view-reflect" class="view">
       <div class="view-head stagger" style="--i:0;"><div><h1 class="hero-prompt">Quiet momentum.</h1><p class="hero-sub">No streaks or red warnings. Just what you’ve moved forward.</p></div><button class="btn btn-primary btn-sm" onclick="openRitual()">Daily Shutdown Ritual</button></div>
       <div class="stats-grid stagger" style="--i:1;"><div class="stat-card"><div class="stat-num" id="statSteps">0</div><div style="font-size:13px; color:var(--ink-muted);">Steps completed this week</div></div><div class="stat-card"><div class="stat-num" id="statMinutes">0</div><div style="font-size:13px; color:var(--ink-muted);">Focused minutes logged</div></div><div class="stat-card"><div class="stat-num" id="statFinished">0</div><div style="font-size:13px; color:var(--ink-muted);">Assignments finished</div></div></div>
       <div class="card stagger" style="--i:2;"><div style="font-size:13px; font-weight:500; color:var(--ink-secondary);">Last 7 days</div><div id="progressBars" class="bar-chart"></div></div>
     </section>
 
-    <!-- SETTINGS -->
     <section id="view-settings" class="view">
       <div class="view-head stagger" style="--i:0;">
-        <div><h1 class="hero-prompt">Account, AI &amp; preferences.</h1><p class="hero-sub" id="settingsAccountBadge">Local session</p></div>
+        <div><h1 class="hero-prompt">Account &amp; preferences.</h1><p class="hero-sub" id="settingsAccountBadge">Local session</p></div>
         <button class="btn btn-secondary btn-sm" onclick="signOutToLanding()">Sign out / View Website</button>
       </div>
 
@@ -598,20 +585,8 @@
         <div style="font-size:12px; color:var(--ink-muted);">Detected timezone: <strong id="settingsTzDisplay"></strong></div>
 
         <div style="padding-top:14px; border-top:1px solid var(--border);">
-          <div style="font-size:14px; font-weight:600; margin-bottom:6px;">OpenRouter AI Coach (Free $0 &amp; Paid Models)</div>
-          <p style="font-size:12.5px; color:var(--ink-muted); margin-bottom:12px;">Uses your site’s <code>/api/ai</code> proxy if hosted, or a personal key below for testing.</p>
-          <div class="form-grid" style="margin-bottom:10px;">
-            <div class="field"><label>OpenRouter API Key (optional local override)</label><input id="settingOrKey" type="password" class="input" placeholder="sk-or-v1-..." onchange="saveOpenRouterSettings()" /></div>
-            <div class="field"><label>Model (use :free for $0 limit)</label><input id="settingOrModel" class="input" value="google/gemini-2.0-flash-exp:free" onchange="saveOpenRouterSettings()" /></div>
-          </div>
-          <label style="display:inline-flex; align-items:center; gap:8px; font-size:12.5px; color:var(--ink-secondary);">
-            <input type="checkbox" id="settingOrWeb" onchange="saveOpenRouterSettings()" /> Enable live Web Search (<code>:online</code> — requires paid credits)
-          </label>
-        </div>
-
-        <div style="padding-top:14px; border-top:1px solid var(--border);">
-          <div style="font-size:14px; font-weight:600; margin-bottom:6px;">Google Calendar OAuth 2.0</div>
-          <div class="field" style="margin-bottom:10px;"><label>Google OAuth Client ID</label><input id="settingGoogleClientId" class="input" onchange="saveGoogleClientId()" /></div>
+          <div style="font-size:14px; font-weight:600; margin-bottom:6px;">Google Calendar Sync</div>
+          <p style="font-size:12.5px; color:var(--ink-muted); margin-bottom:12px;">Connect your Google account to see your events on the Day Timeline and push study blocks.</p>
           <div style="display:flex; gap:8px; flex-wrap:wrap;"><button class="btn btn-primary btn-sm" onclick="connectGoogleOAuth()">Sign in with Google</button><button class="btn btn-secondary btn-sm" onclick="fetchGoogleCalendarEvents()">Sync Now</button><button class="btn btn-ghost btn-sm" onclick="disconnectGoogleOAuth()">Disconnect</button></div>
         </div>
 
@@ -620,7 +595,6 @@
     </section>
   </div>
 
-  <!-- Floating 4-Tab Nav Dock -->
   <nav class="nav-wrap" id="navWrap">
     <div class="nav-dock" id="navDock">
       <div class="nav-pill-bg" id="navPillBg"></div>
@@ -631,7 +605,6 @@
     </div>
   </nav>
 
-  <!-- MODALS & OVERLAYS -->
   <div id="guideModal" class="modal-backdrop" onclick="if(event.target===this) closeGuideModal()"><div class="cmd-box" style="padding:24px; max-width:580px;"><div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px;"><div><p style="font-size:11.5px; color:var(--accent); text-transform:uppercase; letter-spacing:0.05em;">AI Task Guide</p><h3 id="guideTitle" style="font-family:var(--font-serif); font-size:26px; font-weight:400;"></h3></div><button class="btn btn-ghost btn-sm" onclick="closeGuideModal()">Close</button></div><div id="guideMessages" class="guide-messages"></div><div style="display:flex; gap:8px;"><input id="guideInput" class="input" placeholder="Ask how to do this step, or paste your draft…" onkeydown="if(event.key==='Enter') sendGuideFollowup()" /><button class="btn btn-primary btn-sm" onclick="sendGuideFollowup()">Ask</button></div></div></div>
   <div id="authModal" class="modal-backdrop" onclick="if(event.target===this) closeAuthModal()"><div class="cmd-box" style="padding:26px;"><div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;"><span style="font-family:var(--font-serif); font-size:26px;">inch<span style="color:var(--accent);">.</span></span><div class="seg-control"><button class="seg-btn active" id="authTab-signup" onclick="switchAuthTab('signup')">Create account</button><button class="seg-btn" id="authTab-signin" onclick="switchAuthTab('signin')">Sign in</button></div></div><div id="authPlanTag" style="margin-bottom:14px;"></div><div class="field" id="authNameField" style="margin-bottom:12px;"><label>Your name</label><input id="authName" class="input" placeholder="e.g. Alex" /></div><div class="field" style="margin-bottom:12px;"><label>Email</label><input id="authEmail" type="email" class="input" placeholder="you@school.edu" /></div><div class="field" style="margin-bottom:18px;"><label>Password</label><input id="authPassword" type="password" class="input" placeholder="••••••••" /></div><button class="btn btn-primary" style="width:100%;" id="authSubmitBtn" onclick="submitAuth()">Create Account &amp; Enter Inch</button></div></div>
   <div id="ambientModal" class="modal-backdrop" onclick="if(event.target===this) closeAmbientModal()"><div class="cmd-box" style="padding:24px;"><div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;"><div><p style="font-size:11.5px; color:var(--accent); text-transform:uppercase;">Ambient Studio</p><h3 style="font-family:var(--font-serif); font-size:28px; font-weight:400;">Make your space cozy.</h3></div><button class="btn btn-ghost btn-sm" onclick="disableAmbientMode()">Turn Off</button></div><div class="choice-grid" style="margin:0 0 18px;"><button class="choice-btn" onclick="activateAmbientPreset('rain')">Rainy Window<br><span style="font-size:12px; color:var(--ink-muted);">Rain on glass + soft rainfall</span></button><button class="choice-btn" onclick="activateAmbientPreset('midnight')">Midnight Study<br><span style="font-size:12px; color:var(--ink-muted);">Warm embers + brown noise</span></button><button class="choice-btn" onclick="activateAmbientPreset('dusk')">Golden Dusk<br><span style="font-size:12px; color:var(--ink-muted);">Amber twilight + calm pad</span></button><button class="choice-btn" onclick="activateAmbientPreset('custom')">Custom Space<br><span style="font-size:12px; color:var(--ink-muted);">Your own wallpaper &amp; song</span></button></div><div class="form-grid" style="margin-bottom:14px;"><div class="field"><label>Upload Wallpaper</label><input type="file" accept="image/*" class="input" style="padding-top:7px;" onchange="uploadCustomWallpaper(event)" /></div><div class="field"><label>Upload Music (MP3/WAV)</label><input type="file" accept="audio/*" class="input" style="padding-top:7px;" onchange="uploadCustomAudio(event)" /></div></div><div style="display:flex; align-items:center; justify-content:space-between; gap:12px; padding-top:10px; border-top:1px solid var(--border);"><div style="display:flex; align-items:center; gap:8px; flex:1;"><span style="font-size:12px; color:var(--ink-muted);">Volume</span><input type="range" min="0" max="1" step="0.05" value="0.35" style="flex:1;" oninput="setAmbientVolume(this.value)" /></div><button class="btn btn-primary btn-sm" onclick="closeAmbientModal()">Done</button></div></div></div>
@@ -646,15 +619,15 @@
     const SUBJECT_COLORS = { Math:'#A88746', English:'#8C6D5A', Science:'#4D6B53', History:'#9C6B30', French:'#6D6A8A', Other:'#8E887B' };
     const CLUB_PALETTE = ['#A88746', '#4D6B53', '#8C6D5A', '#6D6A8A', '#B57D28', '#2C4A52'];
     const DAY_NAMES = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
-    const DEFAULT_CLIENT_ID = '941381145438-d5dufr2a9m1je5ibks2bedt8v58mmba3.apps.googleusercontent.com';
+    const GOOGLE_CLIENT_ID = '941381145438-d5dufr2a9m1je5ibks2bedt8v58mmba3.apps.googleusercontent.com';
     const USER_TZ = Intl.DateTimeFormat().resolvedOptions().timeZone || 'America/Toronto';
 
     const DEFAULT_STATE = {
       signedIn: false, user: null, onboarded: false, theme: 'light', feeling: 'overwhelmed', maxTasks: 1,
       subjects: ['Math', 'English', 'Science', 'History', 'French', 'Other'],
       weekdayStart: '16:00', weekdayEnd: '20:30',
-      openRouterKey: '', openRouterModel: 'google/gemini-2.0-flash-exp:free', openRouterWeb: false,
-      googleClientId: DEFAULT_CLIENT_ID, googleAccessToken: '',
+      openRouterModel: 'openrouter/free',
+      googleAccessToken: '',
       ambientPreset: '', customWallpaper: '',
       tasks: [], clubs: [], schedule: [], gcalEvents: [], focusLogs: [], stepsCompletedLog: []
     };
@@ -672,13 +645,13 @@
 
     function loadState() {
       try {
-        const raw = localStorage.getItem('inch_v9_state') || localStorage.getItem('inch_v8_state');
+        const raw = localStorage.getItem('inch_v10_state') || localStorage.getItem('inch_v9_state');
         if (!raw) return structuredClone(DEFAULT_STATE);
         const parsed = JSON.parse(raw);
-        return { ...structuredClone(DEFAULT_STATE), ...parsed, googleClientId: parsed.googleClientId || DEFAULT_CLIENT_ID };
+        return { ...structuredClone(DEFAULT_STATE), ...parsed, openRouterModel: 'openrouter/free' };
       } catch { return structuredClone(DEFAULT_STATE); }
     }
-    function saveState() { try { localStorage.setItem('inch_v9_state', JSON.stringify(state)); } catch {} }
+    function saveState() { try { localStorage.setItem('inch_v10_state', JSON.stringify(state)); } catch {} }
     function uid() { return Math.random().toString(36).slice(2, 10); }
     function escapeHtml(str) { return String(str).replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m])); }
     function showToast(msg) { const el=document.getElementById('toast'); el.textContent=msg; el.classList.add('show'); clearTimeout(el._t); el._t=setTimeout(()=>el.classList.remove('show'),2600); }
@@ -720,7 +693,6 @@
     function positionNavPill(btn){const pill=document.getElementById('navPillBg');if(!pill||!btn)return;pill.style.width=`${btn.offsetWidth}px`;pill.style.transform=`translateX(${btn.offsetLeft-5}px)`;}
     function switchView(name){document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));document.getElementById(`view-${name}`).classList.add('active');let activeBtn=null;document.querySelectorAll('.nav-item').forEach(b=>{const m=b.dataset.view===name;b.classList.toggle('active',m);if(m)activeBtn=b;});if(activeBtn)positionNavPill(activeBtn);if(name==='today')renderToday();if(name==='capture')renderCapture();if(name==='schedule')renderSchedule();if(name==='reflect')renderReflect();if(name==='settings')renderSettings();}
 
-    // Ambient Mode
     function openAmbientModal(){document.getElementById('ambientModal').classList.add('active');}
     function closeAmbientModal(){document.getElementById('ambientModal').classList.remove('active');}
     function stopAmbientAudio(){ambientNodes.forEach(n=>{try{n.stop();}catch{}});ambientNodes=[];document.getElementById('customAudioPlayer').pause();}
@@ -732,26 +704,16 @@
     function uploadCustomAudio(e){const f=e.target.files[0];if(!f)return;const a=document.getElementById('customAudioPlayer');a.src=URL.createObjectURL(f);stopAmbientAudio();a.volume=0.35;a.play();document.body.classList.add('ambient-on');document.getElementById('ambientBtn').classList.add('connected');showToast(`Playing ${f.name}`);}
     function setAmbientVolume(v){if(ambientGain)ambientGain.gain.value=Number(v);document.getElementById('customAudioPlayer').volume=Number(v);}
 
-    // OpenRouter AI (uses /api/ai serverless proxy if hosted, or local key in Settings)
     async function callOpenRouter(messages) {
-      const model = state.openRouterWeb && !state.openRouterModel.endsWith(':online') ? `${state.openRouterModel}:online` : state.openRouterModel;
-      if (state.openRouterKey) {
-        const res = await fetch('https://openrouter.ai/api/v1/chat/completions', {
-          method: 'POST',
-          headers: { 'Authorization': `Bearer ${state.openRouterKey}`, 'Content-Type': 'application/json', 'HTTP-Referer': window.location.origin || 'https://inch.app', 'X-Title': 'Inch Planner' },
-          body: JSON.stringify({ model, messages, temperature: 0.4 })
-        });
-        if (!res.ok) throw new Error('OpenRouter error');
-        return (await res.json()).choices?.[0]?.message?.content || '';
-      }
-      // Try same-origin serverless proxy (/api/ai) when deployed on Vercel/Netlify
       const res = await fetch('/api/ai', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ model, messages, temperature: 0.4 })
+        body: JSON.stringify({ model: 'openrouter/free', messages, temperature: 0.4 })
       });
-      if (!res.ok) throw new Error('No AI proxy');
-      return (await res.json()).choices?.[0]?.message?.content || '';
+      if (!res.ok) throw new Error(`AI proxy ${res.status}`);
+      const data = await res.json();
+      if (data.error) throw new Error(data.error.message || 'AI error');
+      return data.choices?.[0]?.message?.content || '';
     }
 
     async function enrichTaskWithAI(taskId) {
@@ -787,14 +749,13 @@
         activeGuide.history.push({ role: 'assistant', content: reply });
         renderGuideMessages();
       } catch {
-        document.getElementById('guideMessages').innerHTML = `<div class="guide-msg ai">Add your OpenRouter key in Settings (or deploy with <code>/api/ai</code>) to unlock live AI tutoring for "${escapeHtml(task.title)}".</div>`;
+        document.getElementById('guideMessages').innerHTML = `<div class="guide-msg ai">Our AI tutor is taking a quick breather right now—try again in a moment, or work from your step breakdown above.</div>`;
       }
     }
     function renderGuideMessages(){const box=document.getElementById('guideMessages');box.innerHTML=activeGuide.history.filter(m=>m.role!=='system').map((m,i)=>(i===0&&m.role==='user')?'':`<div class="guide-msg ${m.role==='user'?'user':'ai'}">${escapeHtml(m.content)}</div>`).join('');box.scrollTop=box.scrollHeight;}
-    async function sendGuideFollowup(){const input=document.getElementById('guideInput'),txt=input.value.trim();if(!txt)return;input.value='';activeGuide.history.push({role:'user',content:txt});renderGuideMessages();try{const reply=await callOpenRouter(activeGuide.history);activeGuide.history.push({role:'assistant',content:reply});renderGuideMessages();}catch{showToast('AI unavailable—check Settings or /api/ai.');}}
+    async function sendGuideFollowup(){const input=document.getElementById('guideInput'),txt=input.value.trim();if(!txt)return;input.value='';activeGuide.history.push({role:'user',content:txt});renderGuideMessages();try{const reply=await callOpenRouter(activeGuide.history);activeGuide.history.push({role:'assistant',content:reply});renderGuideMessages();}catch{showToast('AI tutor is busy—try again in a moment.');}}
     function closeGuideModal(){document.getElementById('guideModal').classList.remove('active');}
 
-    // Time-sensitive parser
     function parseDumpLine(line) {
       let text=line.trim(); if(!text)return null;
       let priority='soon', recurring='', dueDate='', dueTime='', dueAt=null; const now=Date.now();
@@ -916,19 +877,17 @@
     function closeTimer(){clearInterval(timerState.interval);timerState.running=false;document.getElementById('timerOverlay').classList.remove('active');}
 
     function updateGoogleStatusUI(){const btn=document.getElementById('gcalStatusBtn'),dot=document.getElementById('gcalStatusDot'),txt=document.getElementById('gcalStatusText');if(state.googleAccessToken){btn.classList.add('connected');dot.style.background='var(--accent)';txt.textContent='Google Cal Synced';}else{btn.classList.remove('connected');dot.style.background='var(--ink-muted)';txt.textContent='Connect Google Cal';}}
-    function handleGoogleSyncClick(){if(state.googleAccessToken)fetchGoogleCalendarEvents();else if(state.googleClientId)connectGoogleOAuth();else switchView('settings');}
-    function saveGoogleClientId(){state.googleClientId=document.getElementById('settingGoogleClientId').value.trim();saveState();showToast('Client ID saved.');}
-    function connectGoogleOAuth(){const cid=state.googleClientId||DEFAULT_CLIENT_ID;if(location.protocol==='file:')return showToast('Run on http://localhost:8000 or HTTPS for Google OAuth.');if(!window.google?.accounts?.oauth2)return showToast('Google script loading—try again.');google.accounts.oauth2.initTokenClient({client_id:cid,scope:'https://www.googleapis.com/auth/calendar.events',callback:(r)=>{if(r.error)return showToast('Sign-in cancelled.');state.googleAccessToken=r.access_token;saveState();updateGoogleStatusUI();fetchGoogleCalendarEvents();}}).requestAccessToken({prompt:'consent'});}
+    function handleGoogleSyncClick(){if(state.googleAccessToken)fetchGoogleCalendarEvents();else connectGoogleOAuth();}
+    function connectGoogleOAuth(){if(location.protocol==='file:')return showToast('Google OAuth works on your live site.');if(!window.google?.accounts?.oauth2)return showToast('Google script loading—try again.');google.accounts.oauth2.initTokenClient({client_id:GOOGLE_CLIENT_ID,scope:'https://www.googleapis.com/auth/calendar.events',callback:(r)=>{if(r.error)return showToast('Sign-in cancelled.');state.googleAccessToken=r.access_token;saveState();updateGoogleStatusUI();fetchGoogleCalendarEvents();}}).requestAccessToken({prompt:'consent'});}
     function disconnectGoogleOAuth(){state.googleAccessToken='';state.gcalEvents=[];saveState();updateGoogleStatusUI();showToast('Disconnected.');}
     async function fetchGoogleCalendarEvents(){if(!state.googleAccessToken)return connectGoogleOAuth();try{const s=new Date();s.setHours(0,0,0,0);const e=new Date();e.setDate(e.getDate()+7);const res=await fetch(`https://www.googleapis.com/calendar/v3/calendars/primary/events?timeMin=${s.toISOString()}&timeMax=${e.toISOString()}&singleEvents=true&orderBy=startTime`,{headers:{Authorization:`Bearer ${state.googleAccessToken}`}});if(res.status===401){state.googleAccessToken='';saveState();updateGoogleStatusUI();return showToast('Session expired—sign in again.');}const data=await res.json();state.gcalEvents=(data.items||[]).filter(x=>x.start?.dateTime).map(x=>{const st=new Date(x.start.dateTime),en=new Date(x.end.dateTime);return{id:x.id,title:x.summary||'Busy',date:toISO(st),startTime:`${String(st.getHours()).padStart(2,'0')}:${String(st.getMinutes()).padStart(2,'0')}`,duration:Math.max(15,Math.round((en-st)/60000))};});saveState();if(todayMode==='timeline')renderTodayTimeline();showToast(`Synced ${state.gcalEvents.length} events.`);}catch{showToast('Could not reach Google Calendar.');}}
     async function pushScheduleToGoogleCalendar(){if(!state.googleAccessToken)return showToast('Connect Google Cal first or use Export .ics.');const todayISO=toISO(new Date());for(const b of state.schedule.filter(x=>x.date>=todayISO&&!x.isClub).slice(0,10)){const start=new Date(`${b.date}T${b.startTime}:00`),end=new Date(start.getTime()+b.duration*60000);await fetch('https://www.googleapis.com/calendar/v3/calendars/primary/events',{method:'POST',headers:{Authorization:`Bearer ${state.googleAccessToken}`,'Content-Type':'application/json'},body:JSON.stringify({summary:`${b.title} (${b.subject})`,description:`Inch: ${b.stepText}`,start:{dateTime:start.toISOString(),timeZone:USER_TZ},end:{dateTime:end.toISOString(),timeZone:USER_TZ}})});}showToast('Pushed study blocks to Google Calendar.');}
 
-    function saveOpenRouterSettings(){state.openRouterKey=document.getElementById('settingOrKey').value.trim();state.openRouterModel=document.getElementById('settingOrModel').value.trim()||'google/gemini-2.0-flash-exp:free';state.openRouterWeb=document.getElementById('settingOrWeb').checked;saveState();showToast('OpenRouter AI settings saved.');}
-    function renderSettings(){document.getElementById('settingsAccountBadge').textContent=state.user?`${state.user.name} (${state.user.email}) · ${state.user.plan} Plan`:'Local session';document.getElementById('settingsTzDisplay').textContent=USER_TZ;document.getElementById('settingFeeling').value=state.feeling;document.getElementById('settingWeekdayStart').value=state.weekdayStart;document.getElementById('settingWeekdayEnd').value=state.weekdayEnd;document.getElementById('settingOrKey').value=state.openRouterKey||'';document.getElementById('settingOrModel').value=state.openRouterModel||'google/gemini-2.0-flash-exp:free';document.getElementById('settingOrWeb').checked=Boolean(state.openRouterWeb);document.getElementById('settingGoogleClientId').value=state.googleClientId||DEFAULT_CLIENT_ID;}
+    function renderSettings(){document.getElementById('settingsAccountBadge').textContent=state.user?`${state.user.name} (${state.user.email}) · ${state.user.plan} Plan`:'Local session';document.getElementById('settingsTzDisplay').textContent=USER_TZ;document.getElementById('settingFeeling').value=state.feeling;document.getElementById('settingWeekdayStart').value=state.weekdayStart;document.getElementById('settingWeekdayEnd').value=state.weekdayEnd;}
     function updateSettings(){state.feeling=document.getElementById('settingFeeling').value;state.maxTasks=state.feeling==='overwhelmed'?1:(state.feeling==='behind'?2:3);saveState();showToast('Updated.');}
     function updateStudyWindow(){state.weekdayStart=document.getElementById('settingWeekdayStart').value;state.weekdayEnd=document.getElementById('settingWeekdayEnd').value;replanWeek(false);saveState();showToast('Study hours updated.');}
     function exportJSON(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}));a.download='inch-backup.json';a.click();}
-    function resetApp(){if(confirm('Reset all Inch data?')){localStorage.removeItem('inch_v9_state');location.reload();}}
+    function resetApp(){if(confirm('Reset all Inch data?')){localStorage.removeItem('inch_v10_state');location.reload();}}
 
     function openRitual(){const todaySteps=state.stepsCompletedLog.filter(ts=>toISO(new Date(ts))===toISO(new Date())).length;document.getElementById('ritualSummary').textContent=`You completed ${todaySteps} small steps today. Remaining blocks will roll over cleanly to tomorrow.`;document.getElementById('ritualModal').classList.add('active');}
     function closeRitual(){document.getElementById('ritualModal').classList.remove('active');}
@@ -953,3 +912,4 @@
   </script>
 </body>
 </html>
+```
