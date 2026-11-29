@@ -16,61 +16,28 @@
   <script src="https://accounts.google.com/gsi/client" async defer></script>
   <style>
     :root {
-      --bg: #FAF8F3;
-      --bg-elevated: #FFFFFF;
-      --bg-subtle: #F2EEE4;
-      --bg-glass: rgba(250, 248, 243, 0.84);
-      --ink: #15130F;
-      --ink-secondary: #5E574A;
-      --ink-muted: #968D7C;
-      --border: rgba(168, 135, 70, 0.14);
-      --border-strong: rgba(168, 135, 70, 0.34);
-      --specular: rgba(255, 255, 255, 0.9);
-      --accent: #A88746;
-      --accent-glow: rgba(168, 135, 70, 0.18);
-      --accent-soft: rgba(168, 135, 70, 0.09);
-      --sage: #46684D;
-      --sage-soft: rgba(70, 104, 77, 0.11);
-      --amber: #B57D28;
-      --amber-soft: rgba(181, 125, 40, 0.11);
-      --gcal: #8E7340;
+      --bg: #FAF8F3; --bg-elevated: #FFFFFF; --bg-subtle: #F2EEE4; --bg-glass: rgba(250, 248, 243, 0.84);
+      --ink: #15130F; --ink-secondary: #5E574A; --ink-muted: #968D7C;
+      --border: rgba(168, 135, 70, 0.14); --border-strong: rgba(168, 135, 70, 0.34); --specular: rgba(255, 255, 255, 0.9);
+      --accent: #A88746; --accent-glow: rgba(168, 135, 70, 0.18); --accent-soft: rgba(168, 135, 70, 0.09);
+      --sage: #46684D; --sage-soft: rgba(70, 104, 77, 0.11); --amber: #B57D28; --amber-soft: rgba(181, 125, 40, 0.11); --gcal: #8E7340;
       --shadow-sm: 0 1px 2px rgba(21, 19, 15, 0.04);
       --shadow-md: 0 16px 44px -8px rgba(135, 107, 52, 0.11), 0 2px 6px rgba(21, 19, 15, 0.04);
       --shadow-lg: 0 30px 80px -12px rgba(21, 19, 15, 0.16), 0 4px 14px rgba(168, 135, 70, 0.08);
-      --radius-xl: 24px;
-      --radius-lg: 18px;
-      --radius-md: 12px;
-      --radius-sm: 9px;
+      --radius-xl: 24px; --radius-lg: 18px; --radius-md: 12px; --radius-sm: 9px;
       --spring: cubic-bezier(0.16, 1, 0.3, 1);
       --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-serif: 'Instrument Serif', Georgia, serif;
       --font-mono: 'JetBrains Mono', monospace;
     }
-
     [data-theme="dark"] {
-      --bg: #09090B;
-      --bg-elevated: #121216;
-      --bg-subtle: #1A191E;
-      --bg-glass: rgba(12, 12, 15, 0.84);
-      --ink: #F5F0E6;
-      --ink-secondary: #B5AA95;
-      --ink-muted: #736B5C;
-      --border: rgba(212, 180, 117, 0.13);
-      --border-strong: rgba(212, 180, 117, 0.32);
-      --specular: rgba(212, 180, 117, 0.12);
-      --accent: #D4B475;
-      --accent-glow: rgba(212, 180, 117, 0.22);
-      --accent-soft: rgba(212, 180, 117, 0.11);
-      --sage: #7CB38F;
-      --sage-soft: rgba(124, 179, 143, 0.13);
-      --amber: #E2B45A;
-      --amber-soft: rgba(226, 180, 90, 0.13);
-      --gcal: #D4B475;
-      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.5);
-      --shadow-md: 0 18px 48px rgba(0, 0, 0, 0.58), 0 0 0 1px rgba(212, 180, 117, 0.05);
-      --shadow-lg: 0 36px 84px rgba(0, 0, 0, 0.78);
+      --bg: #09090B; --bg-elevated: #121216; --bg-subtle: #1A191E; --bg-glass: rgba(12, 12, 15, 0.84);
+      --ink: #F5F0E6; --ink-secondary: #B5AA95; --ink-muted: #736B5C;
+      --border: rgba(212, 180, 117, 0.13); --border-strong: rgba(212, 180, 117, 0.32); --specular: rgba(212, 180, 117, 0.12);
+      --accent: #D4B475; --accent-glow: rgba(212, 180, 117, 0.22); --accent-soft: rgba(212, 180, 117, 0.11);
+      --sage: #7CB38F; --sage-soft: rgba(124, 179, 143, 0.13); --amber: #E2B45A; --amber-soft: rgba(226, 180, 90, 0.13); --gcal: #D4B475;
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.5); --shadow-md: 0 18px 48px rgba(0, 0, 0, 0.58); --shadow-lg: 0 36px 84px rgba(0, 0, 0, 0.78);
     }
-
     body.ambient-on {
       --bg: #0B0C10; --bg-elevated: rgba(18, 18, 24, 0.68); --bg-subtle: rgba(30, 29, 38, 0.72);
       --bg-glass: rgba(14, 14, 19, 0.78); --ink: #F7F3EA; --ink-secondary: #D4CBB8; --ink-muted: #9E9482;
@@ -81,9 +48,7 @@
     body.ambient-on .card, body.ambient-on .todoist-row, body.ambient-on .todoist-quickbar,
     body.ambient-on .dump-box, body.ambient-on .row-card, body.ambient-on .day-col,
     body.ambient-on .board-col, body.ambient-on .stat-card, body.ambient-on .matrix-quad,
-    body.ambient-on .pill-btn, body.ambient-on .icon-btn, body.ambient-on .drowning-trigger {
-      backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px);
-    }
+    body.ambient-on .pill-btn, body.ambient-on .icon-btn, body.ambient-on .drowning-trigger { backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px); }
 
     .ambient-layer { position: fixed; inset: 0; z-index: 0; pointer-events: none; opacity: 0; transition: opacity 0.8s var(--spring); background-size: cover; background-position: center; }
     body.ambient-on .ambient-layer { opacity: 1; }
@@ -94,7 +59,6 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body { background: var(--bg); color: var(--ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; line-height: 1.5; min-height: 100vh; overflow-x: hidden; scroll-behavior: smooth; transition: background 0.5s var(--spring), color 0.5s var(--spring); }
     body::before { content: ''; position: fixed; top: -180px; left: 50%; transform: translateX(-50%); width: 900px; height: 420px; background: radial-gradient(ellipse at center, var(--accent-glow) 0%, transparent 70%); pointer-events: none; z-index: 0; opacity: 0.65; }
-
     button, input, textarea, select { font-family: inherit; color: inherit; }
     button { cursor: pointer; border: none; background: none; transition: transform 0.28s var(--spring), background 0.28s var(--spring), color 0.28s var(--spring), opacity 0.28s var(--spring), box-shadow 0.28s var(--spring), border-color 0.28s var(--spring); }
     button:active { transform: scale(0.96); }
@@ -105,7 +69,6 @@
     .site-nav { max-width: 1080px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
     .site-links { display: flex; align-items: center; gap: 24px; }
     .site-links a { font-size: 13.5px; font-weight: 500; color: var(--ink-secondary); text-decoration: none; }
-    .site-links a:hover { color: var(--ink); }
     .site-hero { max-width: 840px; margin: 64px auto 88px; padding: 0 24px; text-align: center; }
     .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); padding: 5px 12px; border-radius: 999px; background: var(--accent-soft); border: 1px solid var(--border); margin-bottom: 22px; }
     .site-h1 { font-family: var(--font-serif); font-size: clamp(48px, 7.5vw, 84px); line-height: 0.97; letter-spacing: -0.03em; font-weight: 400; margin-bottom: 20px; }
@@ -178,12 +141,10 @@
 
     .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 42px; padding: 0 20px; border-radius: var(--radius-md); font-size: 13.5px; font-weight: 500; letter-spacing: -0.01em; }
     .btn-primary { background: var(--ink); color: var(--bg); }
-    .btn-primary:hover { opacity: 0.9; transform: translateY(-1px); }
     .btn-gold { background: var(--accent); color: #FFFFFF; }
     [data-theme="dark"] .btn-gold, body.ambient-on .btn-gold { color: #09090B; }
     .btn-secondary { background: var(--bg-subtle); color: var(--ink); border: 1px solid var(--border); }
     .btn-ghost { background: transparent; color: var(--ink-muted); padding: 0 12px; }
-    .btn-ghost:hover { color: var(--ink); }
     .btn-sm { height: 32px; padding: 0 12px; font-size: 12px; border-radius: var(--radius-sm); }
 
     .mic-btn { display: inline-flex; align-items: center; gap: 7px; height: 32px; padding: 0 13px; border-radius: 999px; background: var(--bg-subtle); border: 1px solid var(--border); font-size: 12px; font-weight: 500; color: var(--ink-secondary); }
@@ -266,7 +227,6 @@
     .matrix-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
     @media (max-width: 680px) { .matrix-grid { grid-template-columns: 1fr; } }
     .matrix-quad { background: var(--bg-elevated); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 18px; min-height: 160px; }
-
     .week-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
     .day-col { background: var(--bg-elevated); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 15px; display: flex; flex-direction: column; gap: 8px; min-height: 160px; }
     .day-col.today { border-color: var(--border-strong); box-shadow: var(--shadow-md); }
@@ -295,29 +255,22 @@
     .guide-msg.ai { background: var(--bg-subtle); border-left: 3px solid var(--accent); }
     .guide-msg.user { background: var(--accent-soft); align-self: flex-end; max-width: 85%; }
 
-    /* FULL-SCREEN CHATGPT-STYLE INTERFACE */
-    #chatOverlay {
-      position: fixed; inset: 0; z-index: 150; background: var(--bg);
-      display: none; grid-template-columns: 260px 1fr;
-    }
+    /* FULL CHATGPT-STYLE CHAT */
+    #chatOverlay { position: fixed; inset: 0; z-index: 150; background: var(--bg); display: none; grid-template-columns: 260px 1fr; }
     #chatOverlay.active { display: grid; animation: fadeModal 0.3s var(--spring); }
-    .chat-sidebar {
-      background: var(--bg-subtle); border-right: 1px solid var(--border);
-      padding: 18px 14px; display: flex; flex-direction: column; gap: 12px; overflow-y: auto;
-    }
-    .chat-hist-item {
-      width: 100%; text-align: left; padding: 10px 12px; border-radius: var(--radius-sm);
-      font-size: 13px; color: var(--ink-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-    }
+    .chat-sidebar { background: var(--bg-subtle); border-right: 1px solid var(--border); padding: 18px 14px; display: flex; flex-direction: column; gap: 12px; overflow-y: auto; }
+    .chat-hist-item { width: 100%; text-align: left; padding: 10px 12px; border-radius: var(--radius-sm); font-size: 13px; color: var(--ink-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .chat-hist-item:hover, .chat-hist-item.active { background: var(--bg-elevated); color: var(--ink); }
     .chat-main { display: flex; flex-direction: column; height: 100vh; overflow: hidden; }
-    .chat-topbar { padding: 14px 24px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; }
-    .chat-scroll { flex: 1; overflow-y: auto; padding: 28px 20px; }
-    .chat-thread { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
+    .chat-topbar { padding: 12px 22px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+    .chat-scroll { flex: 1; overflow-y: auto; padding: 24px 20px; }
+    .chat-thread { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
     .chat-bubble { padding: 14px 18px; border-radius: 16px; font-size: 14.5px; line-height: 1.6; white-space: pre-wrap; max-width: 85%; }
     .chat-bubble.user { background: var(--ink); color: var(--bg); align-self: flex-end; border-bottom-right-radius: 4px; }
     .chat-bubble.ai { background: var(--bg-elevated); border: 1px solid var(--border); align-self: flex-start; border-bottom-left-radius: 4px; }
-    .chat-composer-wrap { padding: 16px 20px 24px; border-top: 1px solid var(--border); background: var(--bg); }
+    .chat-action-badge { font-size: 12px; color: var(--sage); background: var(--sage-soft); padding: 6px 12px; border-radius: 999px; align-self: flex-start; font-weight: 500; }
+    .chat-composer-wrap { padding: 12px 20px 22px; border-top: 1px solid var(--border); background: var(--bg); }
+    .chat-chips { max-width: 720px; margin: 0 auto 10px; display: flex; gap: 6px; flex-wrap: wrap; }
     .chat-composer { max-width: 720px; margin: 0 auto; display: flex; gap: 10px; background: var(--bg-elevated); border: 1px solid var(--border-strong); border-radius: 16px; padding: 8px 12px; box-shadow: var(--shadow-md); }
     .chat-composer input { flex: 1; border: none; outline: none; background: transparent; font-size: 14.5px; }
     @media (max-width: 720px) { #chatOverlay { grid-template-columns: 1fr; } .chat-sidebar { display: none; } }
@@ -347,11 +300,7 @@
     .toast { position: fixed; top: 18px; left: 50%; transform: translateX(-50%) translateY(-16px); background: var(--ink); color: var(--bg); padding: 9px 18px; border-radius: 999px; font-size: 13px; font-weight: 500; opacity: 0; pointer-events: none; z-index: 200; transition: all 0.35s var(--spring); box-shadow: var(--shadow-md); }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-    @media (max-width: 640px) {
-      .choice-grid { grid-template-columns: 1fr; }
-      .brand-sub, .site-links { display: none; }
-      .nav-item { padding: 8px 14px; font-size: 12.5px; }
-    }
+    @media (max-width: 640px) { .choice-grid { grid-template-columns: 1fr; } .brand-sub, .site-links { display: none; } .nav-item { padding: 8px 14px; font-size: 12.5px; } }
   </style>
 </head>
 <body>
@@ -360,14 +309,12 @@
   <audio id="customAudioPlayer" loop></audio>
   <div id="toast" class="toast"></div>
 
-  <!-- ==================== 1. LAUNCH WEBSITE ==================== -->
+  <!-- 1. LAUNCH WEBSITE -->
   <div id="landingView">
     <div class="site-nav-wrap">
       <nav class="site-nav">
         <div class="brand"><span class="brand-wordmark">inch<span class="brand-dot">.</span></span></div>
-        <div class="site-links">
-          <a href="#why">Why Inch</a><a href="#how">How it Works</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
-        </div>
+        <div class="site-links"><a href="#why">Why Inch</a><a href="#how">How it Works</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
         <div style="display:flex; gap:8px; align-items:center;">
           <button class="icon-btn" onclick="toggleTheme()" title="Toggle Theme"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2"/></svg></button>
           <button class="btn btn-ghost btn-sm" onclick="openAuthModal('signin')">Sign in</button>
@@ -380,15 +327,9 @@
       <div class="eyebrow">Built for overwhelmed students</div>
       <h1 class="site-h1">One small step<br>is enough.</h1>
       <p class="site-lead">Stop staring at a wall of overdue assignments. Inch turns everything on your plate into a single doable action—with AI guidance, voice capture, cozy ambient focus, and timezone-aware scheduling.</p>
-      <div class="site-cta-row">
-        <button class="btn btn-primary" onclick="openAuthModal('signup', 'Calm')">Start Free</button>
-        <button class="btn btn-secondary" onclick="enterAppPreview()">Preview App Now</button>
-      </div>
+      <div class="site-cta-row"><button class="btn btn-primary" onclick="openAuthModal('signup', 'Calm')">Start Free</button><button class="btn btn-secondary" onclick="enterAppPreview()">Preview App Now</button></div>
       <div class="preview-stage" id="heroPreviewCard">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
-          <span class="tag"><span class="tag-dot" style="background:var(--accent);"></span>AP Lang Prep</span>
-          <span class="tag amber">Due Tomorrow</span>
-        </div>
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;"><span class="tag"><span class="tag-dot" style="background:var(--accent);"></span>AP Lang Prep</span><span class="tag amber">Due Tomorrow</span></div>
         <div id="heroStepText" style="font-size:20px; font-weight:500; letter-spacing:-0.02em; margin-bottom:6px;">Read the prompt &amp; highlight the speaker’s main rhetorical shift</div>
         <div style="font-size:12.5px; color:var(--ink-muted); margin-bottom:20px;">Try clicking below to feel how Inch works</div>
         <div style="display:flex; gap:8px; flex-wrap:wrap;"><button class="btn btn-primary btn-sm" onclick="heroPreviewDone()">Done</button><button class="btn btn-secondary btn-sm" onclick="heroPreviewSmaller()">Too hard</button></div>
@@ -399,15 +340,15 @@
       <div class="section-head"><h2 class="section-h2">Why normal planners fail when you’re stressed.</h2><p class="hero-sub">When everything feels urgent, a giant to-do list creates paralysis—not progress.</p></div>
       <div class="compare-grid">
         <div class="compare-card"><div style="font-size:13px; font-weight:600; color:var(--ink-muted);">TRADITIONAL PLANNERS</div><ul class="compare-list"><li>• Show 25+ tasks at once with angry red overdue badges</li><li>• Give vague labels like “Study for Bio” with no starting point</li><li>• Make you manually drag every block around classes and clubs</li><li>• Guilt-trip you with broken streaks when you need rest</li></ul></div>
-        <div class="compare-card highlight"><div style="font-size:13px; font-weight:600; color:var(--accent);">THE INCH WAY</div><ul class="compare-list"><li>• Shows <strong>1–3 focus cards max</strong> (just 1 when overwhelmed)</li><li>• Breaks assignments into <strong>logical steps</strong> &amp; coaches you through them</li><li>• Auto-schedules 25-minute blocks in your <strong>local timezone</strong></li><li>• Includes <strong>“I’m drowning”</strong> mode &amp; a cozy Ambient Studio</li></ul></div>
+        <div class="compare-card highlight"><div style="font-size:13px; font-weight:600; color:var(--accent);">THE INCH WAY</div><ul class="compare-list"><li>• Shows <strong>1–3 focus cards max</strong> (just 1 when overwhelmed)</li><li>• Breaks assignments into <strong>logical steps</strong> &amp; coaches you through them</li><li>• Auto-schedules blocks in your <strong>local timezone</strong></li><li>• Includes <strong>“I’m drowning”</strong> mode &amp; a cozy Ambient Studio</li></ul></div>
       </div>
     </section>
 
     <section id="how" class="site-section">
       <div class="section-head"><h2 class="section-h2">How to use Inch in 30 seconds.</h2><p class="hero-sub">From brain dump to calm execution.</p></div>
       <div class="steps-3">
-        <div class="bento-card"><div class="bento-num">STEP 01</div><div class="bento-title">Dump or speak it out</div><div class="bento-desc">Type or hit Speak (<span class="kbd">M</span>): <em>“AP lang prep due in 2 hours”</em>. Inch parses exact deadlines, urgency, and subject automatically.</div></div>
-        <div class="bento-card"><div class="bento-num">STEP 02</div><div class="bento-title">Do just the next inch</div><div class="bento-desc">Open Today to see only your most time-sensitive step. Stuck? Click <strong>Too hard</strong> to shrink it, or <strong>Guide me</strong> for live AI tutoring.</div></div>
+        <div class="bento-card"><div class="bento-num">STEP 01</div><div class="bento-title">Dump or speak it out</div><div class="bento-desc">Type or hit Speak (<span class="kbd">M</span>): <em>“art project takes me 1 hour due tomorrow”</em>. Inch parses exact deadlines and durations automatically.</div></div>
+        <div class="bento-card"><div class="bento-num">STEP 02</div><div class="bento-title">Do just the next inch</div><div class="bento-desc">Open Today to see only your most time-sensitive step. Click <strong>Guide me</strong> to chat with an AI tutor that can plan your day.</div></div>
         <div class="bento-card"><div class="bento-num">STEP 03</div><div class="bento-title">Protect your peace</div><div class="bento-desc">Turn on <strong>Ambient Mode</strong> (<span class="kbd">A</span>) for rain on glass &amp; your own music, and wrap up with the <strong>Daily Shutdown Ritual</strong>.</div></div>
       </div>
     </section>
@@ -415,22 +356,18 @@
     <section id="features" class="site-section">
       <div class="section-head"><h2 class="section-h2">Everything you need, nothing loud.</h2></div>
       <div class="bento-grid">
-        <div class="bento-card"><div class="bento-num">01 · AI COACH</div><div class="bento-title">Logical steps &amp; live guidance</div><div class="bento-desc">Breaks complex assignments into real, logical steps and lets you branch into a full ChatGPT-style tutor with saved history.</div></div>
+        <div class="bento-card"><div class="bento-num">01 · AI COACH</div><div class="bento-title">Connected AI Tutor</div><div class="bento-desc">With your consent, Inch AI sees your tasks &amp; schedule—and can plan your day or edit tasks right from chat.</div></div>
         <div class="bento-card"><div class="bento-num">02 · RAPID INBOX</div><div class="bento-title">List, Board, Calendar &amp; Table</div><div class="bento-desc">Time-sensitive sorting (“due in 5 mins” jumps to the top), overdue rescheduling, and drag-and-drop columns.</div></div>
         <div class="bento-card"><div class="bento-num">03 · AMBIENT</div><div class="bento-title">Cozy Ambient Studio</div><div class="bento-desc">Animated rain on glass, midnight study, or upload your own wallpaper and background music.</div></div>
-        <div class="bento-card"><div class="bento-num">04 · SCHEDULE</div><div class="bento-title">Timezone-aware Calendar</div><div class="bento-desc">Auto-timeboxes 25-minute study blocks in your local timezone around clubs and Google Calendar.</div></div>
+        <div class="bento-card"><div class="bento-num">04 · SCHEDULE</div><div class="bento-title">Timezone-aware Calendar</div><div class="bento-desc">Auto-timeboxes study blocks in your local timezone around clubs and Google Calendar.</div></div>
       </div>
     </section>
 
     <section id="pricing" class="site-section">
-      <div class="section-head">
-        <h2 class="section-h2">Simple, honest pricing.</h2>
-        <p class="hero-sub" style="margin-bottom:18px;">Start free. Upgrade when you want cloud AI &amp; live calendar sync.</p>
-        <div class="seg-control"><button class="seg-btn active" id="bill-mo" onclick="setBilling('mo')">Monthly</button><button class="seg-btn" id="bill-yr" onclick="setBilling('yr')">Yearly (Save 33%)</button></div>
-      </div>
+      <div class="section-head"><h2 class="section-h2">Simple, honest pricing.</h2><p class="hero-sub" style="margin-bottom:18px;">Start free. Upgrade when you want cloud AI &amp; live calendar sync.</p><div class="seg-control"><button class="seg-btn active" id="bill-mo" onclick="setBilling('mo')">Monthly</button><button class="seg-btn" id="bill-yr" onclick="setBilling('yr')">Yearly (Save 33%)</button></div></div>
       <div class="pricing-grid">
         <div class="price-card"><div><div style="font-size:14px; font-weight:600;">Calm</div><div class="price-amount">$0</div><div style="font-size:12.5px; color:var(--ink-muted);">Free forever on this device</div><ul class="price-list"><li>1–3 Focus cards &amp; “I’m drowning” mode</li><li>Rapid Inbox (List, Board, Calendar, Table)</li><li>Eisenhower Priority Matrix &amp; Voice Capture</li><li>Pomodoro ring timer &amp; .ics export</li></ul></div><button class="btn btn-secondary" style="width:100%;" onclick="openAuthModal('signup', 'Calm')">Start Free</button></div>
-        <div class="price-card featured"><div><div style="display:flex; justify-content:space-between; align-items:center;"><span style="font-size:14px; font-weight:600;">Gold</span><span class="tag amber">Most Popular</span></div><div class="price-amount" id="goldPrice">$6<span style="font-size:18px; color:var(--ink-muted);">/mo</span></div><div style="font-size:12.5px; color:var(--ink-muted);" id="goldBillNote">Billed monthly · Cancel anytime</div><ul class="price-list"><li>Everything in Calm</li><li>AI logical step breakdown &amp; Guide Me chat</li><li>Live Google Calendar 2-way OAuth sync</li><li>Ambient Studio (Custom wallpaper &amp; songs)</li></ul></div><button class="btn btn-gold" style="width:100%;" onclick="openAuthModal('signup', 'Gold')">Create Gold Account</button></div>
+        <div class="price-card featured"><div><div style="display:flex; justify-content:space-between; align-items:center;"><span style="font-size:14px; font-weight:600;">Gold</span><span class="tag amber">Most Popular</span></div><div class="price-amount" id="goldPrice">$6<span style="font-size:18px; color:var(--ink-muted);">/mo</span></div><div style="font-size:12.5px; color:var(--ink-muted);" id="goldBillNote">Billed monthly · Cancel anytime</div><ul class="price-list"><li>Everything in Calm</li><li>Connected AI Tutor (edits tasks &amp; plans day)</li><li>Live Google Calendar 2-way OAuth sync</li><li>Ambient Studio (Custom wallpaper &amp; songs)</li></ul></div><button class="btn btn-gold" style="width:100%;" onclick="openAuthModal('signup', 'Gold')">Create Gold Account</button></div>
         <div class="price-card"><div><div style="font-size:14px; font-weight:600;">Scholar</div><div class="price-amount" id="scholarPrice">$12<span style="font-size:18px; color:var(--ink-muted);">/mo</span></div><div style="font-size:12.5px; color:var(--ink-muted);">For heavy semesters &amp; supporters</div><ul class="price-list"><li>Everything in Gold</li><li>Unlimited recurring clubs &amp; schedules</li><li>JSON archive &amp; priority updates</li><li>Supports student mental-health tools</li></ul></div><button class="btn btn-secondary" style="width:100%;" onclick="openAuthModal('signup', 'Scholar')">Choose Scholar</button></div>
       </div>
     </section>
@@ -448,7 +385,7 @@
     <footer class="site-footer"><span><strong style="font-family:var(--font-serif); font-size:18px; color:var(--ink);">inch.</strong> One step is enough.</span><span>© 2026 Inch</span></footer>
   </div>
 
-  <!-- ==================== 2. APP SHELL ==================== -->
+  <!-- 2. APP SHELL -->
   <div id="appShell" class="app-shell">
     <header class="topbar">
       <div class="brand"><span class="brand-wordmark">inch<span class="brand-dot">.</span></span><span class="brand-sub" id="moodHeaderLabel">One step is enough</span></div>
@@ -483,12 +420,12 @@
 
     <section id="view-capture" class="view">
       <div class="view-head stagger" style="--i:0;">
-        <div><h1 class="hero-prompt">Inbox &amp; capture.</h1><p class="hero-sub">Supports exact times like <span class="kbd">due in 5 mins</span> or <span class="kbd">at 9pm</span>.</p></div>
+        <div><h1 class="hero-prompt">Inbox &amp; capture.</h1><p class="hero-sub">Try <span class="kbd">art project takes me 1 hour</span> or <span class="kbd">due in 5 mins</span>.</p></div>
         <div class="seg-control"><button class="seg-btn active" id="capSeg-inbox" onclick="setCaptureMode('inbox')">Inbox</button><button class="seg-btn" id="capSeg-dump" onclick="setCaptureMode('dump')">Brain Dump</button><button class="seg-btn" id="capSeg-matrix" onclick="setCaptureMode('matrix')">Matrix</button></div>
       </div>
       <div id="inboxQuickBar" class="todoist-quickbar stagger" style="--i:1;">
         <div class="todoist-input-row">
-          <input id="quickTaskInput" class="todoist-input" placeholder="Add task… e.g. AP lang RLCP prep due in 5 mins ! (press Enter)" />
+          <input id="quickTaskInput" class="todoist-input" placeholder="Add task… e.g. art Tim Burton style takes me 1 hour due tomorrow (press Enter)" />
           <button id="micQuickBtn" class="mic-btn" onclick="toggleMicCapture('quick')" title="Speak task (M)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg><span id="micQuickLbl">Speak</span></button>
           <button class="btn btn-primary btn-sm" onclick="commitQuickTask()">Add</button>
         </div>
@@ -577,7 +514,7 @@
     </div>
   </nav>
 
-  <!-- AI GUIDE MODAL (with Branch to Full Chat button) -->
+  <!-- AI GUIDE MODAL -->
   <div id="guideModal" class="modal-backdrop" onclick="if(event.target===this) closeGuideModal()">
     <div class="cmd-box" style="padding:24px; max-width:580px;">
       <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px;">
@@ -592,7 +529,7 @@
     </div>
   </div>
 
-  <!-- FULL CHATGPT-STYLE CHAT INTERFACE -->
+  <!-- FULL CHATGPT-STYLE CONNECTED CHAT -->
   <div id="chatOverlay">
     <aside class="chat-sidebar">
       <button class="btn btn-primary btn-sm" style="width:100%;" onclick="startNewChat()">+ New Chat</button>
@@ -602,14 +539,23 @@
     <main class="chat-main">
       <div class="chat-topbar">
         <div style="font-weight:600; font-size:14.5px;" id="chatHeaderTitle">Inch AI Tutor</div>
-        <button class="btn btn-secondary btn-sm" onclick="closeFullChat()">← Back to Inch</button>
+        <div style="display:flex; gap:8px; align-items:center;">
+          <button id="aiConsentBtn" class="pill-btn" onclick="toggleAIConsent()">
+            <span id="aiConsentDot" class="tag-dot" style="background:var(--ink-muted);"></span>
+            <span id="aiConsentLbl">AI Access: Off</span>
+          </button>
+          <button class="btn btn-secondary btn-sm" onclick="closeFullChat()">← Back to Inch</button>
+        </div>
       </div>
-      <div class="chat-scroll" id="chatScroll">
-        <div class="chat-thread" id="chatThread"></div>
-      </div>
+      <div class="chat-scroll" id="chatScroll"><div class="chat-thread" id="chatThread"></div></div>
       <div class="chat-composer-wrap">
+        <div class="chat-chips">
+          <button class="pill-btn" onclick="sendQuickChatPrompt('Plan my day based on my tasks and free time')">Plan my day</button>
+          <button class="pill-btn" onclick="sendQuickChatPrompt('What should I work on first right now?')">What first?</button>
+          <button class="pill-btn" onclick="sendQuickChatPrompt('Break down my hardest task into 3 logical steps')">Break down hardest</button>
+        </div>
         <div class="chat-composer">
-          <input id="chatInput" placeholder="Message Inch AI…" onkeydown="if(event.key==='Enter') sendFullChatMessage()" />
+          <input id="chatInput" placeholder="Ask Inch AI to plan your day, edit a task, or tutor you…" onkeydown="if(event.key==='Enter') sendFullChatMessage()" />
           <button class="btn btn-primary btn-sm" onclick="sendFullChatMessage()">Send</button>
         </div>
       </div>
@@ -636,7 +582,7 @@
       signedIn: false, user: null, onboarded: false, theme: 'light', feeling: 'overwhelmed', maxTasks: 1,
       subjects: ['Math', 'English', 'Science', 'History', 'French', 'Other'],
       weekdayStart: '16:00', weekdayEnd: '20:30',
-      googleAccessToken: '', ambientPreset: '', customWallpaper: '',
+      aiConsent: true, googleAccessToken: '', ambientPreset: '', customWallpaper: '',
       tasks: [], clubs: [], schedule: [], gcalEvents: [], focusLogs: [], stepsCompletedLog: [], chats: []
     };
 
@@ -654,15 +600,15 @@
 
     function loadState() {
       try {
-        const raw = localStorage.getItem('inch_v11_state') || localStorage.getItem('inch_v10_state');
+        const raw = localStorage.getItem('inch_v12_state') || localStorage.getItem('inch_v11_state');
         if (!raw) return structuredClone(DEFAULT_STATE);
         return { ...structuredClone(DEFAULT_STATE), ...JSON.parse(raw) };
       } catch { return structuredClone(DEFAULT_STATE); }
     }
-    function saveState() { try { localStorage.setItem('inch_v11_state', JSON.stringify(state)); } catch {} }
+    function saveState() { try { localStorage.setItem('inch_v12_state', JSON.stringify(state)); } catch {} }
     function uid() { return Math.random().toString(36).slice(2, 10); }
     function escapeHtml(str) { return String(str).replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m])); }
-    function cleanAIText(str) { return String(str).replace(/#{1,6}\s*/g, '').replace(/\*\*/g, '').replace(/\|---+\|/g, '').trim(); }
+    function cleanAIText(str) { return String(str).replace(/\[\[ACTION:[\s\S]*?\]\]/g, '').replace(/#{1,6}\s*/g, '').replace(/\*\*/g, '').replace(/\|---+\|/g, '').trim(); }
     function showToast(msg) { const el=document.getElementById('toast'); el.textContent=msg; el.classList.add('show'); clearTimeout(el._t); el._t=setTimeout(()=>el.classList.remove('show'),2600); }
 
     function toISO(d) { return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; }
@@ -714,24 +660,72 @@
     function uploadCustomAudio(e){const f=e.target.files[0];if(!f)return;const a=document.getElementById('customAudioPlayer');a.src=URL.createObjectURL(f);stopAmbientAudio();a.volume=0.35;a.play();document.body.classList.add('ambient-on');document.getElementById('ambientBtn').classList.add('connected');showToast(`Playing ${f.name}`);}
     function setAmbientVolume(v){if(ambientGain)ambientGain.gain.value=Number(v);document.getElementById('customAudioPlayer').volume=Number(v);}
 
-    // Fast, Medium-Length, Clean AI Calls
-    async function callOpenRouter(messages) {
+    // ---------- CONNECTED AI ECOSYSTEM ----------
+    async function callOpenRouterRaw(messages) {
       const res = await fetch('/api/ai', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ model: 'openrouter/free', messages, temperature: 0.4, max_tokens: 350 })
+        body: JSON.stringify({ model: 'openrouter/free', messages, temperature: 0.4, max_tokens: 900 })
       });
       if (!res.ok) throw new Error(`AI proxy ${res.status}`);
       const data = await res.json();
       if (data.error) throw new Error(data.error.message || 'AI error');
-      return cleanAIText(data.choices?.[0]?.message?.content || '');
+      return data.choices?.[0]?.message?.content || '';
+    }
+
+    function buildEcosystemContext() {
+      if (!state.aiConsent) return 'User has not granted access to their tasks/schedule.';
+      const today = toISO(new Date());
+      const openTasks = state.tasks.filter(t => !t.completedAt).map(t => ({
+        id: t.id, title: t.title, subject: t.subject, due: formatDueBadge(t) || 'No date',
+        estMinutes: t.estMinutes, priority: t.priority, steps: t.steps.map(s => s.text)
+      }));
+      const todayBlocks = state.schedule.filter(b => b.date === today).map(b => `${b.startTime} (${b.duration}m): ${b.title}`);
+      return `USER CONTEXT (Timezone: ${USER_TZ}, Today: ${today}):
+Tasks: ${JSON.stringify(openTasks)}
+Today's Schedule: ${JSON.stringify(todayBlocks)}
+Clubs: ${JSON.stringify(state.clubs.map(c => `${c.title} at ${c.startTime} for ${c.duration}m`))}`;
+    }
+
+    function executeAIActions(rawText) {
+      if (!state.aiConsent) return [];
+      const logs = [];
+      const matches = [...rawText.matchAll(/\[\[ACTION:([\s\S]*?)\]\]/g)];
+      matches.forEach(m => {
+        try {
+          const act = JSON.parse(m[1]);
+          if (act.type === 'add_task' && act.title) {
+            const t = createTaskObj({ title: act.title, subject: act.subject || 'Other', dueDate: act.dueDate || '', priority: act.priority || 'soon', estMinutes: Number(act.estMinutes) || 25 });
+            state.tasks.unshift(t);
+            logs.push(`Added task "${t.title}" (${t.estMinutes}m)`);
+          } else if (act.type === 'edit_task' && act.id) {
+            const t = state.tasks.find(x => x.id === act.id);
+            if (t) {
+              if (act.estMinutes) t.estMinutes = Number(act.estMinutes);
+              if (act.priority) t.priority = act.priority;
+              if (act.dueDate !== undefined) t.dueDate = act.dueDate;
+              if (Array.isArray(act.steps)) t.steps = act.steps.map(s => ({ id: uid(), text: String(s), done: false }));
+              logs.push(`Updated "${t.title}"`);
+            }
+          } else if (act.type === 'schedule_block' && act.title && act.startTime) {
+            state.schedule.push({
+              id: uid(), date: act.date || toISO(new Date()), startTime: act.startTime,
+              duration: Number(act.duration) || 30, title: act.title, subject: act.subject || 'Study',
+              color: SUBJECT_COLORS[act.subject] || '#A88746', isClub: false, stepText: act.title
+            });
+            logs.push(`Scheduled "${act.title}" at ${act.startTime} (${act.duration || 30}m)`);
+          }
+        } catch {}
+      });
+      if (logs.length) { saveState(); renderToday(); }
+      return logs;
     }
 
     async function enrichTaskWithAI(taskId) {
       const task = state.tasks.find(t => t.id === taskId); if (!task) return;
       try {
-        const prompt = `Break down this student task into 3 concrete, logical steps (no generic advice). Task: "${task.title}" (${task.subject}). Return ONLY a JSON array of 3 short strings.`;
-        const reply = await callOpenRouter([{ role: 'user', content: prompt }]);
+        const prompt = `Break down this student task into 3 concrete, logical, domain-specific steps (never generic advice). Task: "${task.title}" (${task.subject}, ${task.estMinutes} mins). Return ONLY a JSON array of 3 short strings.`;
+        const reply = await callOpenRouterRaw([{ role: 'user', content: prompt }]);
         const match = reply.match(/\[[\s\S]*\]/);
         if (match) {
           const steps = JSON.parse(match[0]);
@@ -754,10 +748,10 @@
       document.getElementById('guideMessages').innerHTML = `<div class="guide-msg ai">Thinking…</div>`;
       document.getElementById('guideModal').classList.add('active');
       try {
-        const sys = `You are a calm, concise student tutor. Keep responses medium length (around 100-140 words). Write in clean plain text with simple numbered steps. Do NOT use markdown symbols like ###, **, or tables.`;
+        const sys = `You are a calm, smart student tutor. Write 100-150 words in complete sentences. NO markdown symbols like ###, **, or tables.`;
         const userMsg = `Assignment: "${task.title}" (${task.subject}).\nCurrent step: "${step ? step.text : task.title}".\nExplain clearly how to do this step right now.`;
         activeGuide.history = [{ role: 'system', content: sys }, { role: 'user', content: userMsg }];
-        const reply = await callOpenRouter(activeGuide.history);
+        const reply = cleanAIText(await callOpenRouterRaw(activeGuide.history));
         activeGuide.history.push({ role: 'assistant', content: reply });
         renderGuideMessages();
         document.getElementById('branchChatRow').style.display = 'flex';
@@ -766,64 +760,73 @@
       }
     }
     function renderGuideMessages(){const box=document.getElementById('guideMessages');box.innerHTML=activeGuide.history.filter(m=>m.role!=='system').map((m,i)=>(i===0&&m.role==='user')?'':`<div class="guide-msg ${m.role==='user'?'user':'ai'}">${escapeHtml(m.content)}</div>`).join('');box.scrollTop=box.scrollHeight;}
-    async function sendGuideFollowup(){const input=document.getElementById('guideInput'),txt=input.value.trim();if(!txt)return;input.value='';activeGuide.history.push({role:'user',content:txt});renderGuideMessages();try{const reply=await callOpenRouter(activeGuide.history);activeGuide.history.push({role:'assistant',content:reply});renderGuideMessages();}catch{showToast('AI tutor is busy—try again in a moment.');}}
+    async function sendGuideFollowup(){const input=document.getElementById('guideInput'),txt=input.value.trim();if(!txt)return;input.value='';activeGuide.history.push({role:'user',content:txt});renderGuideMessages();try{const reply=cleanAIText(await callOpenRouterRaw(activeGuide.history));activeGuide.history.push({role:'assistant',content:reply});renderGuideMessages();}catch{showToast('AI tutor is busy—try again in a moment.');}}
     function closeGuideModal(){document.getElementById('guideModal').classList.remove('active');}
 
-    // FULL CHATGPT-STYLE CHAT WITH SAVED HISTORY
+    function updateAIConsentUI() {
+      const btn = document.getElementById('aiConsentBtn'), dot = document.getElementById('aiConsentDot'), lbl = document.getElementById('aiConsentLbl');
+      if (state.aiConsent) { btn.classList.add('connected'); dot.style.background='var(--sage)'; lbl.textContent='AI Access: On'; }
+      else { btn.classList.remove('connected'); dot.style.background='var(--ink-muted)'; lbl.textContent='AI Access: Off'; }
+    }
+    function toggleAIConsent() { state.aiConsent = !state.aiConsent; saveState(); updateAIConsentUI(); showToast(state.aiConsent ? 'AI can now view & edit your tasks.' : 'AI access paused.'); }
+
     function openFullChatFromGuide() {
       closeGuideModal();
-      const chat = { id: uid(), title: activeGuide.title || 'Study Chat', messages: [...activeGuide.history] };
-      state.chats.unshift(chat);
-      activeChatId = chat.id;
-      saveState();
-      renderChatSidebar();
-      renderChatThread();
+      const chat = { id: uid(), title: activeGuide.title || 'Study Chat', messages: activeGuide.history.filter(m => m.role !== 'system') };
+      state.chats.unshift(chat); activeChatId = chat.id; saveState();
+      updateAIConsentUI(); renderChatSidebar(); renderChatThread();
       document.getElementById('chatOverlay').classList.add('active');
       setTimeout(() => document.getElementById('chatInput').focus(), 60);
     }
     function startNewChat() {
-      const chat = { id: uid(), title: 'New Study Chat', messages: [{ role: 'system', content: 'You are a calm, concise student tutor. Keep responses medium length (100-150 words) in clean plain text without ### or ** symbols.' }] };
-      state.chats.unshift(chat);
-      activeChatId = chat.id;
-      saveState();
-      renderChatSidebar();
-      renderChatThread();
+      const chat = { id: uid(), title: 'New Study Chat', messages: [] };
+      state.chats.unshift(chat); activeChatId = chat.id; saveState();
+      renderChatSidebar(); renderChatThread();
     }
     function selectChat(id) { activeChatId = id; renderChatSidebar(); renderChatThread(); }
     function closeFullChat() { document.getElementById('chatOverlay').classList.remove('active'); }
     function renderChatSidebar() {
-      document.getElementById('chatHistoryList').innerHTML = state.chats.map(c => `
-        <button class="chat-hist-item ${c.id===activeChatId?'active':''}" onclick="selectChat('${c.id}')">${escapeHtml(c.title)}</button>
-      `).join('');
+      document.getElementById('chatHistoryList').innerHTML = state.chats.map(c => `<button class="chat-hist-item ${c.id===activeChatId?'active':''}" onclick="selectChat('${c.id}')">${escapeHtml(c.title)}</button>`).join('');
     }
     function renderChatThread() {
-      const chat = state.chats.find(c => c.id === activeChatId);
-      if (!chat) return;
+      const chat = state.chats.find(c => c.id === activeChatId); if (!chat) return;
       document.getElementById('chatHeaderTitle').textContent = chat.title;
       const thread = document.getElementById('chatThread');
-      thread.innerHTML = chat.messages.filter(m => m.role !== 'system').map((m, i) => {
+      thread.innerHTML = chat.messages.map((m, i) => {
         if (i === 0 && m.role === 'user' && m.content.startsWith('Assignment:')) return '';
+        if (m.role === 'action') return `<div class="chat-action-badge">✓ ${escapeHtml(m.content)}</div>`;
         return `<div class="chat-bubble ${m.role==='user'?'user':'ai'}">${escapeHtml(m.content)}</div>`;
-      }).join('') || `<div style="color:var(--ink-muted); font-size:14px;">Ask anything about your assignment…</div>`;
-      const scroll = document.getElementById('chatScroll');
-      scroll.scrollTop = scroll.scrollHeight;
+      }).join('') || `<div style="color:var(--ink-muted); font-size:14px;">Ask Inch AI to plan your day, edit tasks, or tutor you…</div>`;
+      const scroll = document.getElementById('chatScroll'); scroll.scrollTop = scroll.scrollHeight;
     }
+    function sendQuickChatPrompt(text) { document.getElementById('chatInput').value = text; sendFullChatMessage(); }
     async function sendFullChatMessage() {
-      const input = document.getElementById('chatInput'), txt = input.value.trim();
-      if (!txt) return;
+      const input = document.getElementById('chatInput'), txt = input.value.trim(); if (!txt) return;
       const chat = state.chats.find(c => c.id === activeChatId); if (!chat) return;
       input.value = '';
       if (chat.title === 'New Study Chat') chat.title = txt.slice(0, 28);
       chat.messages.push({ role: 'user', content: txt });
       saveState(); renderChatSidebar(); renderChatThread();
+
+      const sysPrompt = `You are Inch AI, a smart, calm academic assistant integrated into the user's planner.
+Keep responses medium-length (100-180 words), complete sentences, plain clean text (NO ###, NO **, NO markdown tables).
+${buildEcosystemContext()}
+If the user asks you to add a task, edit a task, or plan/schedule their day, include one or more action tags at the end of your reply like:
+[[ACTION:{"type":"schedule_block","title":"Art Project","startTime":"16:00","duration":60,"subject":"Other"}]]
+[[ACTION:{"type":"add_task","title":"Math Quiz","subject":"Math","dueDate":"2026-11-30","estMinutes":30,"priority":"urgent"}]]
+[[ACTION:{"type":"edit_task","id":"TASK_ID","estMinutes":60,"priority":"urgent"}]]`;
+
+      const apiMsgs = [{ role: 'system', content: sysPrompt }, ...chat.messages.filter(m => m.role !== 'action')];
       try {
-        const reply = await callOpenRouter(chat.messages);
-        chat.messages.push({ role: 'assistant', content: reply });
+        const rawReply = await callOpenRouterRaw(apiMsgs);
+        const actionsDone = executeAIActions(rawReply);
+        chat.messages.push({ role: 'assistant', content: cleanAIText(rawReply) });
+        actionsDone.forEach(a => chat.messages.push({ role: 'action', content: a }));
         saveState(); renderChatThread();
       } catch { showToast('AI tutor is busy—try again in a moment.'); }
     }
 
-    // Time-sensitive parser
+    // ---------- SMART DURATION & TIME PARSER ----------
     function parseDumpLine(line) {
       let text=line.trim(); if(!text)return null;
       let priority='soon', recurring='', dueDate='', dueTime='', dueAt=null; const now=Date.now();
@@ -831,23 +834,33 @@
       else if(/\bp3\b|later/i.test(text)){priority='later';text=text.replace(/\bp3\b/gi,'').trim();}
       if(/\bdaily\b/i.test(text)){recurring='daily';text=text.replace(/\bdaily\b/gi,'').trim();}
       else if(/\bweekly\b/i.test(text)){recurring='weekly';text=text.replace(/\bweekly\b/gi,'').trim();}
+
       const relMatch=text.match(/\b(?:due\s+)?in\s+(\d+)\s*(m|min|mins|minute|minutes|h|hr|hrs|hour|hours)\b/i);
       if(relMatch){const val=Number(relMatch[1]);const ms=/h/i.test(relMatch[2])?val*3600000:val*60000;const target=new Date(now+ms);dueAt=target.getTime();dueDate=toISO(target);dueTime=`${String(target.getHours()).padStart(2,'0')}:${String(target.getMinutes()).padStart(2,'0')}`;priority='urgent';text=text.replace(relMatch[0],'').trim();}
       const clockMatch=text.match(/\b(?:at|by)\s+(\d{1,2})(?::(\d{2}))?\s*(am|pm)?\b/i);
       if(clockMatch&&!dueAt){let hr=Number(clockMatch[1]),min=Number(clockMatch[2]||0);const ap=(clockMatch[3]||'').toLowerCase();if(ap==='pm'&&hr<12)hr+=12;if(ap==='am'&&hr===12)hr=0;dueTime=`${String(hr).padStart(2,'0')}:${String(min).padStart(2,'0')}`;text=text.replace(clockMatch[0],'').trim();}
-      let estMinutes=25; const dur=text.match(/(\d+(?:\.\d+)?)\s*(h|hr|hrs|hour|hours|m|min|mins|minutes)\b/i);
-      if(dur){estMinutes=/h/i.test(dur[2])?Math.round(parseFloat(dur[1])*60):Math.round(parseFloat(dur[1]));text=text.replace(dur[0],'').trim();}
+
+      // Smart duration parsing: "takes me 1 hour", "half an hour", "an hour", "45m"
+      let estMinutes=25;
+      if(/\bhalf\s+an\s+hour\b/i.test(text)){estMinutes=30;text=text.replace(/\b(it\s+)?(takes\s+me\s+)?half\s+an\s+hour\b/gi,'').trim();}
+      else if(/\ban\s+hour\b/i.test(text)){estMinutes=60;text=text.replace(/\b(it\s+)?(takes\s+me\s+)?an\s+hour\b/gi,'').trim();}
+      else {
+        const dur=text.match(/(?:it\s+)?(?:takes\s+(?:me\s+)?)?(?:about\s+)?(\d+(?:\.\d+)?)\s*(h|hr|hrs|hour|hours|m|min|mins|minutes)\b/i);
+        if(dur){estMinutes=/h/i.test(dur[2])?Math.round(parseFloat(dur[1])*60):Math.round(parseFloat(dur[1]));text=text.replace(dur[0],'').trim();}
+      }
+
       if(!dueDate){if(/\btoday\b/i.test(text)){dueDate=toISO(new Date());text=text.replace(/\b(due\s*)?today\b/gi,'').trim();}else if(/\b(tomorrow|tmrw)\b/i.test(text)){dueDate=offsetDateISO(1);text=text.replace(/\b(due\s*)?(tomorrow|tmrw)\b/gi,'').trim();}else{const wd=text.match(/\b(?:due\s*)?(next\s+)?(sun|mon|tue|tues|wed|thu|thur|thurs|fri|sat)(?:day|nesday|rsday|urday)?\b/i);if(wd){const map={sun:0,mon:1,tue:2,wed:3,thu:4,fri:5,sat:6};const dNum=map[wd[2].toLowerCase().slice(0,3)];if(dNum!==undefined){dueDate=nextWeekdayISO(dNum,Boolean(wd[1]));text=text.replace(wd[0],'').trim();}}}}
       if(!dueDate&&dueTime)dueDate=toISO(new Date());
       if(dueDate&&!dueAt){const dt=parseLocalDate(dueDate);if(dueTime){const[hh,mm]=dueTime.split(':').map(Number);dt.setHours(hh,mm,0,0);}else dt.setHours(23,59,0,0);dueAt=dt.getTime();}
+
       let subject='Other'; const aliases={Math:/\b(math|calc|algebra|geometry|stats)\b/i,English:/\b(english|eng|lang|rlcp|essay|lit)\b/i,Science:/\b(science|bio|biology|chem|physics|lab)\b/i,History:/\b(history|hist|apush)\b/i,French:/\b(french|fr)\b/i};
       for(const[s,rx]of Object.entries(aliases))if(rx.test(text)){subject=s;break;}
       if(dueAt){const hoursLeft=(dueAt-now)/3600000;if(hoursLeft<=24)priority='urgent';else if(hoursLeft>96&&priority!=='urgent')priority='later';}
       text=text.replace(/\bdue\b/gi,'').replace(/\s{2,}/g,' ').trim()||line.trim();
       return {id:uid(),title:text,subject,dueDate,dueTime,dueAt,priority,estMinutes,recurring};
     }
-    function sortByUrgencyAndTime(a,b){const prioRank={urgent:0,soon:1,later:2};if(a.dueAt&&b.dueAt){const diff=a.dueAt-b.dueAt;if(Math.abs(diff)>1000)return diff;}if(a.dueAt&&!b.dueAt)return -1;if(!a.dueAt&&b.dueAt)return 1;return prioRank[a.priority]-prioRank[b.priority];}
 
+    function sortByUrgencyAndTime(a,b){const prioRank={urgent:0,soon:1,later:2};if(a.dueAt&&b.dueAt){const diff=a.dueAt-b.dueAt;if(Math.abs(diff)>1000)return diff;}if(a.dueAt&&!b.dueAt)return -1;if(!a.dueAt&&b.dueAt)return 1;return prioRank[a.priority]-prioRank[b.priority];}
     function selectOnboardFeeling(f,btn){onboardFeeling=f;document.querySelectorAll('#onboardChoices .choice-btn').forEach(b=>b.classList.remove('selected'));btn.classList.add('selected');}
     function finishOnboarding(){state.onboarded=true;state.feeling=onboardFeeling;state.maxTasks=onboardFeeling==='overwhelmed'?1:(onboardFeeling==='behind'?2:3);const list=document.getElementById('onboardSubjects').value.split(',').map(s=>s.trim()).filter(Boolean);if(list.length)state.subjects=[...new Set([...list,'Other'])];replanWeek(false);saveState();document.getElementById('onboardingOverlay').classList.remove('active');switchView('today');}
 
@@ -901,7 +914,7 @@
       const now=Date.now(),activeTasks=state.tasks.filter(t=>!t.completedAt&&(!t.hiddenUntil||t.hiddenUntil<now)&&t.steps.some(s=>!s.done)).sort(sortByUrgencyAndTime).slice(0,state.maxTasks);
       const stack=document.getElementById('focusStack');
       if(!activeTasks.length){stack.innerHTML=`<div class="card stagger" style="--i:1;text-align:center;padding:48px 24px;"><p style="font-family:var(--font-serif);font-size:30px;margin-bottom:6px;">Your slate is clear.</p><p style="font-size:14px;color:var(--ink-muted);margin-bottom:20px;">Add tasks in your Inbox or speak what’s on your mind.</p><div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;"><button class="btn btn-primary btn-sm" onclick="switchView('capture')">Open Inbox</button><button class="btn btn-secondary btn-sm" onclick="switchView('capture');setTimeout(()=>toggleMicCapture('quick'),150);">Speak a task</button></div></div>`;}
-      else{stack.innerHTML=activeTasks.map((task,idx)=>{const step=task.steps.find(s=>!s.done),color=SUBJECT_COLORS[task.subject]||SUBJECT_COLORS.Other,dueBadge=formatDueBadge(task);return`<div class="card focus-card stagger" style="--i:${idx+1};" id="card-${task.id}"><div class="card-meta"><div style="display:flex;gap:7px;flex-wrap:wrap;"><span class="tag"><span class="tag-dot" style="background:${color};"></span>${escapeHtml(task.subject)}</span>${dueBadge?`<span class="tag amber">Due ${dueBadge}</span>`:''}${task.recurring?`<span class="tag sage">↻ ${task.recurring}</span>`:''}</div><div style="display:flex;gap:4px;"><button class="btn btn-secondary btn-sm" onclick="openTaskGuide('${task.id}','${step.id}')">Guide me</button><button class="btn btn-ghost btn-sm" onclick="openTimer('${task.id}','${step.id}')">Focus 25m</button></div></div><div class="step-title">${escapeHtml(step.text)}</div><div class="task-parent">Part of: ${escapeHtml(task.title)}</div><div class="card-actions"><button class="btn btn-primary" onclick="completeStep('${task.id}','${step.id}')"><svg class="check-svg" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg> Done</button><button class="btn btn-secondary" onclick="makeStepSmaller('${task.id}','${step.id}')">Too hard</button><button class="btn btn-ghost" onclick="skipTask('${task.id}')">Skip</button></div></div>`;}).join('');}
+      else{stack.innerHTML=activeTasks.map((task,idx)=>{const step=task.steps.find(s=>!s.done),color=SUBJECT_COLORS[task.subject]||SUBJECT_COLORS.Other,dueBadge=formatDueBadge(task);return`<div class="card focus-card stagger" style="--i:${idx+1};" id="card-${task.id}"><div class="card-meta"><div style="display:flex;gap:7px;flex-wrap:wrap;"><span class="tag"><span class="tag-dot" style="background:${color};"></span>${escapeHtml(task.subject)}</span>${dueBadge?`<span class="tag amber">Due ${dueBadge}</span>`:''}${task.recurring?`<span class="tag sage">↻ ${task.recurring}</span>`:''}</div><div style="display:flex;gap:4px;"><button class="btn btn-secondary btn-sm" onclick="openTaskGuide('${task.id}','${step.id}')">Guide me</button><button class="btn btn-ghost btn-sm" onclick="openTimer('${task.id}','${step.id}')">Focus ${Math.min(60,task.estMinutes||25)}m</button></div></div><div class="step-title">${escapeHtml(step.text)}</div><div class="task-parent">Part of: ${escapeHtml(task.title)} (${task.estMinutes||25}m)</div><div class="card-actions"><button class="btn btn-primary" onclick="completeStep('${task.id}','${step.id}')"><svg class="check-svg" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg> Done</button><button class="btn btn-secondary" onclick="makeStepSmaller('${task.id}','${step.id}')">Too hard</button><button class="btn btn-ghost" onclick="skipTask('${task.id}')">Skip</button></div></div>`;}).join('');}
       const weekSteps=state.stepsCompletedLog.filter(ts=>ts>Date.now()-7*86400000).length;
       document.getElementById('todayProgressNote').textContent=weekSteps?`${weekSteps} steps moved forward this week`:'';
       if(todayMode==='timeline')renderTodayTimeline();
@@ -916,11 +929,27 @@
     function openQuickBlockModal(t){document.getElementById('qbTime').value=t||'16:00';document.getElementById('qbTitle').value='';document.getElementById('blockModal').classList.add('active');}
     function closeQuickBlockModal(){document.getElementById('blockModal').classList.remove('active');}
     function saveQuickBlock(){const title=document.getElementById('qbTitle').value.trim()||'Focused Study';state.schedule.push({id:uid(),date:toISO(new Date()),startTime:document.getElementById('qbTime').value||'16:00',duration:Number(document.getElementById('qbDur').value)||25,title,subject:'Timebox',color:'#A88746',isClub:false,stepText:title});saveState();closeQuickBlockModal();renderTodayTimeline();showToast('Scheduled on Today.');}
-    function autoTimeboxToday(){const todayISO=toISO(new Date());state.schedule=state.schedule.filter(b=>b.date!==todayISO||b.isClub);const dow=new Date().getDay(),busy=[];state.clubs.forEach(c=>{if(c.days.includes(dow))busy.push([timeToMins(c.startTime),timeToMins(c.startTime)+Number(c.duration)]);});(state.gcalEvents||[]).filter(e=>e.date===todayISO).forEach(e=>busy.push([timeToMins(e.startTime),timeToMins(e.startTime)+e.duration]));const now=new Date();let cursor=Math.ceil(Math.max(now.getHours()*60+30,timeToMins(state.weekdayStart||'16:00'))/15)*15;state.tasks.filter(t=>!t.completedAt).sort(sortByUrgencyAndTime).slice(0,4).forEach(t=>{while(busy.some(([bs,be])=>!(cursor+25<=bs||cursor>=be))&&cursor+25<=21*60)cursor+=15;if(cursor+25<=21*60){state.schedule.push({id:uid(),date:todayISO,startTime:minsToTime(cursor),duration:25,title:t.title,subject:t.subject,color:SUBJECT_COLORS[t.subject]||'#A88746',isClub:false,stepText:t.title});busy.push([cursor,cursor+25]);cursor+=35;}});saveState();renderTodayTimeline();showToast('Auto-timeboxed Today.');}
+
+    function autoTimeboxToday(){
+      const todayISO=toISO(new Date()); state.schedule=state.schedule.filter(b=>b.date!==todayISO||b.isClub);
+      const dow=new Date().getDay(), busy=[];
+      state.clubs.forEach(c=>{if(c.days.includes(dow))busy.push([timeToMins(c.startTime),timeToMins(c.startTime)+Number(c.duration)]);});
+      (state.gcalEvents||[]).filter(e=>e.date===todayISO).forEach(e=>busy.push([timeToMins(e.startTime),timeToMins(e.startTime)+e.duration]));
+      const now=new Date(); let cursor=Math.ceil(Math.max(now.getHours()*60+30,timeToMins(state.weekdayStart||'16:00'))/15)*15;
+      state.tasks.filter(t=>!t.completedAt).sort(sortByUrgencyAndTime).slice(0,4).forEach(t=>{
+        const dur=Math.min(120, Math.max(15, Number(t.estMinutes)||25));
+        while(busy.some(([bs,be])=>!(cursor+dur<=bs||cursor>=be))&&cursor+dur<=22*60) cursor+=15;
+        if(cursor+dur<=22*60){
+          state.schedule.push({id:uid(),date:todayISO,startTime:minsToTime(cursor),duration:dur,title:t.title,subject:t.subject,color:SUBJECT_COLORS[t.subject]||'#A88746',isClub:false,stepText:t.title});
+          busy.push([cursor,cursor+dur]); cursor+=dur+10;
+        }
+      });
+      saveState(); renderTodayTimeline(); showToast('Auto-timeboxed Today.');
+    }
 
     function setScheduleMode(m){scheduleMode=m;document.getElementById('schSeg-week').classList.toggle('active',m==='week');document.getElementById('schSeg-clubs').classList.toggle('active',m==='clubs');document.getElementById('scheduleWeekPane').style.display=m==='week'?'block':'none';document.getElementById('scheduleClubsPane').style.display=m==='clubs'?'block':'none';renderSchedule();}
     function renderSchedule(){if(scheduleMode==='week')renderPlan();else renderClubs();}
-    function replanWeek(notify=true){const blocks=[],queue=[];state.tasks.filter(t=>!t.completedAt).sort(sortByUrgencyAndTime).forEach(t=>{let rem=t.estMinutes||25;while(rem>0){const chunk=Math.min(25,rem);queue.push({title:t.title,subject:t.subject,duration:chunk,color:SUBJECT_COLORS[t.subject]||'#A88746',stepText:(t.steps.find(s=>!s.done)||{}).text||t.title});rem-=chunk;}});let qi=0;for(let off=0;off<7;off++){const d=new Date();d.setDate(d.getDate()+off);const iso=toISO(d),dow=d.getDay(),busy=[];state.clubs.forEach(c=>{if(c.days.includes(dow)){busy.push([timeToMins(c.startTime),timeToMins(c.startTime)+Number(c.duration)]);blocks.push({id:uid(),date:iso,startTime:c.startTime,duration:Number(c.duration),title:c.title,subject:'Activity',color:c.color,isClub:true,stepText:'Recurring'});}});(state.gcalEvents||[]).filter(e=>e.date===iso).forEach(e=>busy.push([timeToMins(e.startTime),timeToMins(e.startTime)+e.duration]));let cursor=(dow===0||dow===6)?timeToMins('10:00'):timeToMins(state.weekdayStart||'16:00');if(off===0){const n=new Date();cursor=Math.max(cursor,Math.ceil((n.getHours()*60+n.getMinutes()+10)/15)*15);}const endWin=(dow===0||dow===6)?timeToMins('18:00'):timeToMins(state.weekdayEnd||'20:30');let placed=0;while(qi<queue.length&&cursor+25<=endWin&&placed<4){const item=queue[qi],conflict=busy.find(([bs,be])=>!(cursor+item.duration<=bs||cursor>=be));if(conflict){cursor=conflict[1]+10;continue;}blocks.push({id:uid(),date:iso,startTime:minsToTime(cursor),duration:item.duration,title:item.title,subject:item.subject,color:item.color,isClub:false,stepText:item.stepText});busy.push([cursor,cursor+item.duration]);cursor+=item.duration+10;qi++;placed++;}}state.schedule=blocks;saveState();if(notify){renderPlan();showToast('Week re-planned.');}}
+    function replanWeek(notify=true){const blocks=[],queue=[];state.tasks.filter(t=>!t.completedAt).sort(sortByUrgencyAndTime).forEach(t=>{const dur=Math.min(120,Math.max(15,Number(t.estMinutes)||25));queue.push({title:t.title,subject:t.subject,duration:dur,color:SUBJECT_COLORS[t.subject]||'#A88746',stepText:(t.steps.find(s=>!s.done)||{}).text||t.title});});let qi=0;for(let off=0;off<7;off++){const d=new Date();d.setDate(d.getDate()+off);const iso=toISO(d),dow=d.getDay(),busy=[];state.clubs.forEach(c=>{if(c.days.includes(dow)){busy.push([timeToMins(c.startTime),timeToMins(c.startTime)+Number(c.duration)]);blocks.push({id:uid(),date:iso,startTime:c.startTime,duration:Number(c.duration),title:c.title,subject:'Activity',color:c.color,isClub:true,stepText:'Recurring'});}});(state.gcalEvents||[]).filter(e=>e.date===iso).forEach(e=>busy.push([timeToMins(e.startTime),timeToMins(e.startTime)+e.duration]));let cursor=(dow===0||dow===6)?timeToMins('10:00'):timeToMins(state.weekdayStart||'16:00');if(off===0){const n=new Date();cursor=Math.max(cursor,Math.ceil((n.getHours()*60+n.getMinutes()+10)/15)*15);}const endWin=(dow===0||dow===6)?timeToMins('18:00'):timeToMins(state.weekdayEnd||'20:30');let placed=0;while(qi<queue.length&&placed<4){const item=queue[qi];if(cursor+item.duration>endWin)break;const conflict=busy.find(([bs,be])=>!(cursor+item.duration<=bs||cursor>=be));if(conflict){cursor=conflict[1]+10;continue;}blocks.push({id:uid(),date:iso,startTime:minsToTime(cursor),duration:item.duration,title:item.title,subject:item.subject,color:item.color,isClub:false,stepText:item.stepText});busy.push([cursor,cursor+item.duration]);cursor+=item.duration+10;qi++;placed++;}}state.schedule=blocks;saveState();if(notify){renderPlan();showToast('Week re-planned.');}}
     function gcalUrlForBlock(b){const s=b.date.replace(/-/g,'')+'T'+b.startTime.replace(':','')+'00',e=b.date.replace(/-/g,'')+'T'+minsToTime(timeToMins(b.startTime)+b.duration).replace(':','')+'00';return`https://calendar.google.com/calendar/render?${new URLSearchParams({action:'TEMPLATE',text:`${b.title} (${b.subject})`,dates:`${s}/${e}`,ctz:USER_TZ,details:b.stepText})}`;}
     function renderPlan(){const cols=[];for(let i=0;i<7;i++){const d=new Date();d.setDate(d.getDate()+i);const iso=toISO(d);const dayBlocks=state.schedule.filter(b=>b.date===iso).sort((a,b)=>a.startTime.localeCompare(b.startTime));cols.push(`<div class="day-col stagger ${i===0?'today':''}" style="--i:${i};"><div style="display:flex;justify-content:space-between;padding-bottom:8px;border-bottom:1px solid var(--border);"><span style="font-weight:600;font-size:13.5px;">${i===0?'Today':DAY_NAMES[d.getDay()]}</span><span style="font-family:var(--font-mono);font-size:11px;color:var(--ink-muted);">${d.toLocaleDateString(undefined,{month:'short',day:'numeric'})}</span></div>${dayBlocks.map(b=>`<div class="block-card" style="border-left-color:${b.color};"><div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-muted);">${b.startTime} · ${b.duration}m</div><div style="font-size:13px;font-weight:500;">${escapeHtml(b.title)}</div><a class="gcal-link" href="${gcalUrlForBlock(b)}" target="_blank" rel="noopener">+ Google Cal</a></div>`).join('')||`<div style="font-size:12px;color:var(--ink-muted);padding:10px 0;">Open space</div>`}</div>`);}document.getElementById('weekGrid').innerHTML=cols.join('');}
     function exportICS(){const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Inch//EN'];state.schedule.forEach(b=>{const s=b.date.replace(/-/g,'')+'T'+b.startTime.replace(':','')+'00',e=b.date.replace(/-/g,'')+'T'+minsToTime(timeToMins(b.startTime)+b.duration).replace(':','')+'00';lines.push('BEGIN:VEVENT',`UID:${b.id}@inch`,`DTSTART;TZID=${USER_TZ}:${s}`,`DTEND;TZID=${USER_TZ}:${e}`,`SUMMARY:${b.title}`,'END:VEVENT');});lines.push('END:VCALENDAR');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([lines.join('\r\n')],{type:'text/calendar'}));a.download='inch-week.ics';a.click();}
@@ -949,7 +978,7 @@
     function updateSettings(){state.feeling=document.getElementById('settingFeeling').value;state.maxTasks=state.feeling==='overwhelmed'?1:(state.feeling==='behind'?2:3);saveState();showToast('Updated.');}
     function updateStudyWindow(){state.weekdayStart=document.getElementById('settingWeekdayStart').value;state.weekdayEnd=document.getElementById('settingWeekdayEnd').value;replanWeek(false);saveState();showToast('Study hours updated.');}
     function exportJSON(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}));a.download='inch-backup.json';a.click();}
-    function resetApp(){if(confirm('Reset all Inch data?')){localStorage.removeItem('inch_v11_state');location.reload();}}
+    function resetApp(){if(confirm('Reset all Inch data?')){localStorage.removeItem('inch_v12_state');location.reload();}}
 
     function openRitual(){const todaySteps=state.stepsCompletedLog.filter(ts=>toISO(new Date(ts))===toISO(new Date())).length;document.getElementById('ritualSummary').textContent=`You completed ${todaySteps} small steps today. Remaining blocks will roll over cleanly to tomorrow.`;document.getElementById('ritualModal').classList.add('active');}
     function closeRitual(){document.getElementById('ritualModal').classList.remove('active');}
@@ -974,3 +1003,4 @@
   </script>
 </body>
 </html>
+```
